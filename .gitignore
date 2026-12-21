@@ -1,0 +1,7 @@
+# nunca publicar: chave que assina o APK
+*.keystore
+android/build/
+*.apk
+__pycache__/
+*.log
+config.json

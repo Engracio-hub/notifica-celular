@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#000000</color>
+    <color name="card">#1C1C1E</color>
+    <color name="separador">#38383A</color>
+    <color name="texto">#FFFFFF</color>
+    <color name="suave">#98989F</color>
+    <color name="marca">#0A84FF</color>
+    <color name="ok">#30D158</color>
+    <color name="trilho">#39393D</color>
+    <color name="perigo">#FF453A</color>
+</resources>

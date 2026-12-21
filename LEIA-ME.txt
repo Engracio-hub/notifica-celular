@@ -1,0 +1,30 @@
+NOTIFICA CELULAR - notificações do Windows no Android (em casa e fora)
+
+1. PC: abra "Abrir Notifica Celular.bat". Se o Windows perguntar sobre o firewall,
+   permita em redes PRIVADAS.
+2. Celular: instale NotificaPC.apk, toque em "Procurar meu PC" e no nome do computador.
+3. Confira se o número de 6 dígitos é o mesmo nas duas telas e clique em Permitir no PC.
+4. PC: ligue a chave dos apps que devem ir para o celular. Nada ligado = nada é enviado.
+
+FORA DE CASA
+Para parear sem estar na mesma rede: no PC, "Parear celular pela internet"; no celular,
+"Parear pela internet" e digite o código de 6 caracteres.
+Depois de parear, funciona pela internet sozinho: se o celular não
+confirmar em 8 segundos, o PC publica a notificação CIFRADA no ntfy.sh. Não precisa de conta
+nem de instalar o app ntfy. O PC precisa estar ligado. Limite gratuito do ntfy: cerca de
+250 mensagens por dia. O ntfy guarda as mensagens por cerca de 12 horas.
+
+Se o PC não aparecer na busca, use "Digitar o IP".
+Um celular por vez: parear outro substitui o anterior.
+
+Limites: só pega notificações do próprio Windows (avisos desenhados pelo app não entram);
+uma notificação que some em menos de 2 segundos pode escapar.
+
+Recompilar o APK: pwsh android\compilar.ps1
+Guarde android\assinatura.keystore: sem ela não dá para atualizar o app instalado.
+Configuração (chave do celular e apps ligados): %APPDATA%\NotificaCelular\config.json
+
+OUTROS DESTINOS (botão na janela do PC)
+Telegram, Discord, Gmail e WhatsApp (CallMeBot). Cada um só liga se o teste passar.
+Nesses destinos o texto vai para o serviço escolhido. Instagram não foi feito: não há forma
+oficial de uma conta pessoal enviar mensagem por programa.
